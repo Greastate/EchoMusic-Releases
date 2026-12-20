@@ -1,8 +1,8 @@
 {
-  "versionName": "1.8.30",
-  "versionCode": 52,
-  "apkName": "EchoMusic-1.8.30-release.apk",
+  "versionName": "1.8.31",
+  "versionCode": 53,
+  "apkName": "EchoMusic-1.8.31-release.apk",
   "apkSize": 24574762,
-  "sha256": "5db3e06089ca05b97322e85170509832f937fa1e626eaacd19624189f1a4d86c",
-  "notes": "## EchoMusic 1.8.30\n\n### 更新内容\n\n- **悬浮歌词窗口缩放按钮**：将控制栏中容易被误认为「全屏」的缩放按钮，替换为带窗口外框的尺寸调节图标并显示「大小」文字标签，按钮区域适当加宽；同时更新悬浮歌词外观面板与设置页中的操作提示文案。\n\n### 安装\n\n下载下方 `EchoMusic-1.8.30-release.apk` 安装；覆盖安装需与已装版本签名一致。"
+  "sha256": "74fcb670ff674c30adbee7540e5e0453702734941079564768363bc86387a49b",
+  "notes": "## EchoMusic 1.8.31\n\n### 更新内容\n\n- **悬浮歌词缩放按钮**：恢复简洁的单图标按钮样式与原有等宽布局，去掉“大小”文字标签和加宽处理；仅保留更明确的窗口尺寸调节图标，并恢复原有提示文案。\n\n### 安装\n\n下载下方 `EchoMusic-1.8.31-release.apk` 安装；覆盖安装需与已装版本签名一致。"
 }
