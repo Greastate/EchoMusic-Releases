@@ -1,8 +1,8 @@
 {
-  "versionName": "1.8.35",
-  "versionCode": 57,
-  "apkName": "EchoMusic-1.8.35-release.apk",
+  "versionName": "1.8.36",
+  "versionCode": 58,
+  "apkName": "EchoMusic-1.8.36-release.apk",
   "apkSize": 24693048,
-  "sha256": "2ee04487dbad1bbbde1fbcdbc1ab67785f6311fe0028be0251801727cf7aafc4",
-  "notes": "## EchoMusic 1.8.35\n\n### 更新内容\n\n- **更换为全新「暖玉音符」应用图标**：暖白浅玉底色搭配深绿音符与回声弧线，整体更温润简洁；优化音符比例与小尺寸辨识度，桌面、最近任务和系统设置中的图标显示更清晰。\n\n### 安装\n\n下载下方 `EchoMusic-1.8.35-release.apk` 安装；覆盖安装需与已装版本签名一致。"
+  "sha256": "f2d6feac550012fb30a18dfb4dd68c349a34e03969f3ada8ff11a704d0ed8884",
+  "notes": "## EchoMusic 1.8.36\n\n### 更新内容\n\n- **个人账号直接登录**：百度网盘、115 网盘、OneDrive 均改为使用个人账号登录，不再需要填写 AppKey、SecretKey、AppID、应用（客户端）ID 等开发者参数。\n- **百度网盘网页扫码登录**：改为百度账号扫码流程，应用内直接展示网盘返回的登录二维码；扫码确认后自动完成登录并加密保存登录凭证。\n- **115 网盘免配置登录**：内置应用标识，直接使用 115 App 扫描二维码并确认即可登录个人账号。\n- **OneDrive 免配置登录**：内置应用标识，直接按提示在浏览器打开 Microsoft 授权页并输入验证码登录个人 Microsoft 账户。\n- **统一云端流程不变**：三种云端仍共用同一套浏览目录、索引、播放、下载、投屏与元数据流程；登录失效时会提示重新登录。\n\n### 安装\n\n下载下方 `EchoMusic-1.8.36-release.apk` 安装；覆盖安装需与已装版本签名一致。"
 }
