@@ -1,8 +1,8 @@
 {
-  "versionName": "1.8.48",
-  "versionCode": 70,
-  "apkName": "EchoMusic-1.8.48-release.apk",
-  "apkSize": 24676840,
-  "sha256": "80a0f2731f23f26ed688dc737904775ddbe17a7fc7de758d7e9db98fad17be59",
-  "notes": "# v1.8.48\n\n## 主要更新\n\n- **歌曲详情页喜欢状态即时显示**：喜欢列表在启动时即加载进内存，详情页直接按歌曲 ID、内容哈希与路径匹配喜欢记录；同步产生的占位记录也能立即命中，不再需要等待后台回填 songId 后才显示「已喜欢」。喜欢/取消喜欢同样按哈希与路径去重，不会产生重复记录。\n- **操作区顺序调整**：歌曲详情页的「添加到歌单」按钮移到最左侧。\n- **不喜欢切歌遵守当前播放规则**：随机播放时移除当前歌曲会沿既有随机链路切到本应播放的下一首，并保持剩余歌曲的随机顺序与播放历史不变；列表循环/单曲循环按列表顺序切到下一首并跳过被移除歌曲；顺序播放到最后一首被移除时停止播放，不再回绕到开头。"
+  "versionName": "1.8.49",
+  "versionCode": 71,
+  "apkName": "EchoMusic-1.8.49-release.apk",
+  "apkSize": 24791127,
+  "sha256": "45105784d248d95ccc81fb0c0f571d1f68221d41a77cb2a9858ec6ba8c359211",
+  "notes": "# v1.8.49\n\n## 主要更新\n\n- **Android 工具链与基础框架升级**：Gradle 9.9.4、AGP 9.5.3、Kotlin 2.5.0、compileSdk/targetSdk 37（Android 17），构建 JDK 21；保持 minSdk 26 与 Java 17 字节码目标，不影响老设备兼容。\n- **依赖全面升级**：Compose BOM 2026.12.00（Material3 1.5.0）、Media3 1.11.1、Navigation 2.10.2、Room 2.8.5、OkHttp 5.5.1、Coroutines 1.11.0 等，提升播放稳定性、系统兼容性与新特性支持。\n- **新版 API 适配**：适配 Media3 音频轨道接口与 Material3 SliderState，修正 Room KSP 校验路径与超大协程方法编译问题。"
 }
