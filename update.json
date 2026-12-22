@@ -1,8 +1,8 @@
 {
-  "versionName": "1.8.61",
-  "versionCode": 83,
-  "apkName": "EchoMusic-1.8.61-release.apk",
+  "versionName": "1.8.62",
+  "versionCode": 84,
+  "apkName": "EchoMusic-1.8.62-release.apk",
   "apkSize": 24982115,
-  "sha256": "4045f74f6e02e0a223adb033a8f2ca3abff491ccc2a774b66603060bc6536ee7",
-  "notes": "# EchoMusic 1.8.61\n\n- 悬浮歌词的锁定键移至最左，缩放手柄收进右下方的控制栏。拖动手柄即可同时调整宽高，窗口外不再凸出一块。\n- 平板导航按按钮数量收紧高度，四周留白。手机底栏、迷你播放器和页头采用更透明的磨砂底色。\n- 修复连续轻拉误展开页头，以及页头内容变矮后列表顶部仍留有大块空白的问题。\n- 保存播放队列或进度时，如果文件替换失败，会保留上一次成功保存的记录。"
+  "sha256": "ea81641bea78960efc3ca9f9850a4fca4b08f19f8c9622d2744fcca2a5cb46b4",
+  "notes": "# EchoMusic 1.8.62\n\n- 点开悬浮歌词后，拖动**整个浮窗背景右下角**的斜纹即可调整宽高。手柄位于背景边界内，与操作栏分开；锁定仍是操作栏最左边的按钮。"
 }
