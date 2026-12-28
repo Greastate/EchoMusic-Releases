@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
-  "versionName": "2.2.4",
-  "versionCode": 103,
-  "tag": "v2.2.4",
-  "apkName": "EchoMusic-2.2.4-arm64-v8a-release.apk",
-  "apkSize": 15374142,
-  "sha256": "b438eeb6f9907fc4751d2fb0f0f9df30dad55cf7a2ac9d1de9b75856802b5ce8",
-  "notes": "# EchoMusic 2.2.4\n\n- 曲库体检采用唱片内页布局：外圈显示完全健康的歌曲占比，可直接切换全部、有问题和完全健康的歌曲。\n- 「来源」和「筛选」并排。来源菜单显示各来源有问题的歌曲数与总数，切换来源时保留其他筛选条件；格式、音质、歌手等条件集中在同一个面板。\n- 曲库体检可点歌曲查看异常与资料，播放键独立保留。重新检测期间继续显示上次结果。菜单和面板跟随全局磨砂设置。\n- 本地与云端歌曲资料分开浏览，支持双向传输；改进目录和缩略图缓存，降低大曲库列表的加载开销。\n- 重做曲库首页的分类切换和歌曲列表，保留各分类的滚动位置。\n- 更新歌曲管理、相似音乐与投屏输出页面，相似音乐扫描可停止。\n- 修复配置同步写入基线失败的问题，减少低性能模式中残留的动效与悬浮歌词延迟。",
+  "versionName": "2.2.5",
+  "versionCode": 104,
+  "tag": "v2.2.5",
+  "apkName": "EchoMusic-2.2.5-arm64-v8a-release.apk",
+  "apkSize": 15423310,
+  "sha256": "3a898249aa179b1c9c584e48133afb47c32a438c36b24fe89789b81b6113ed0e",
+  "notes": "# EchoMusic 2.2.5\n\n- 新增「设置 → 曲库 → 本地扫描」，可设置扫描目录、排除目录、录音和最低时长。默认排除系统标记的录音和常见录音目录，升级后会重建旧的本地曲库索引。\n- 修复曲库体检的歌曲列表和详情未显示已有封面的问题。优先显示本地封面，按需读取已有封面地址。",
   "apks": [
     {
       "abi": "arm64-v8a",
-      "id": 957586651,
-      "name": "EchoMusic-2.2.4-arm64-v8a-release.apk",
-      "size": 15374142,
-      "sha256": "b438eeb6f9907fc4751d2fb0f0f9df30dad55cf7a2ac9d1de9b75856802b5ce8"
+      "id": 957650384,
+      "name": "EchoMusic-2.2.5-arm64-v8a-release.apk",
+      "size": 15423310,
+      "sha256": "3a898249aa179b1c9c584e48133afb47c32a438c36b24fe89789b81b6113ed0e"
     },
     {
       "abi": "universal",
-      "id": 957588089,
-      "name": "EchoMusic-2.2.4-universal-release.apk",
-      "size": 25688399,
-      "sha256": "d14e9770b8f831a66453f5195f41fb98dbd898e9a3b8ef7aa254d0e7166cc2dc"
+      "id": 957650804,
+      "name": "EchoMusic-2.2.5-universal-release.apk",
+      "size": 25737567,
+      "sha256": "d72c3d5c168ab42f2e1f783408b98cc753bb195b4e7d2e22d9e41382d9258df3"
     }
   ]
 }
