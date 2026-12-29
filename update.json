@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
-  "versionName": "2.5.0",
-  "versionCode": 110,
-  "tag": "v2.5.0",
-  "apkName": "EchoMusic-2.5.0-arm64-v8a-release.apk",
+  "versionName": "2.5.1",
+  "versionCode": 111,
+  "tag": "v2.5.1",
+  "apkName": "EchoMusic-2.5.1-arm64-v8a-release.apk",
   "apkSize": 15521638,
-  "sha256": "7f240fa8150769f1aa8a81c206795f8535e6ce6dc0819f2182014907559b6b31",
-  "notes": "## EchoMusic 2.5.0\n\n- 「设置 → 曲库管理」现在默认显示整理收件箱，补全歌曲资料、体检、上传修改、修复离线下载和相似录音都从这里进入。\n- 曲目索引的「体检异常」可以再次点击，勾选缺封面、缺歌词、缺标签、0 字节等具体情况；命中任一类型就会显示，支持与搜索、来源和其他筛选组合使用。\n- 点歌曲查看档案；长按或左滑打开文字菜单。可以多选歌曲，批量处理前先核对适用和跳过的项目。下载离线音频和下载云端资料分别显示。\n- 版本对照台支持比较同一来源内的相似录音，多选录音组，逐组调整要保留的版本。清理前会逐项标明本机原件、下载副本或云端原文件。\n- 关闭云端后仍可用本机搜索、体检、资料编辑与相似录音。已下载的 NAS 音频可在离线时分析，依赖网络的操作会显示状态。\n- 改善编辑云端连接时键盘和底部悬浮栏对按钮的遮挡。",
+  "sha256": "bf5f998269d10c6ed8c78afebd9d857aae4432e0b833d1877183ecbccb13cc05",
+  "notes": "## EchoMusic 2.5.1\n\n- 还原浅色页面的冷绿色底色与悬浮底栏、迷你播放器的半透明层次；恢复 28dp 圆角、主色选中胶囊、柔和单层轮廓与轻投影，在深色和高透明度下继续保持清楚的前景对比。\n- 歌曲菜单、歌曲信息弹窗和底部面板改用同一套柔和轮廓，去掉真机上生硬的内外双描边。\n- 本地扫描、相似音乐、云端配置同步和投屏等设置二级页面统一不显示悬浮播放器，正文与底部操作区直接避让系统导航栏。",
   "apks": [
     {
       "abi": "arm64-v8a",
-      "id": 963453875,
-      "name": "EchoMusic-2.5.0-arm64-v8a-release.apk",
+      "id": 963751757,
+      "name": "EchoMusic-2.5.1-arm64-v8a-release.apk",
       "size": 15521638,
-      "sha256": "7f240fa8150769f1aa8a81c206795f8535e6ce6dc0819f2182014907559b6b31"
+      "sha256": "bf5f998269d10c6ed8c78afebd9d857aae4432e0b833d1877183ecbccb13cc05"
     },
     {
       "abi": "universal",
-      "id": 963454152,
-      "name": "EchoMusic-2.5.0-universal-release.apk",
+      "id": 963752273,
+      "name": "EchoMusic-2.5.1-universal-release.apk",
       "size": 25835895,
-      "sha256": "b85df47f630179f1215f3bf3c689e29c908320fe84d54ef332cb7eb5fab8aae1"
+      "sha256": "eeabcdf58937444bcd16f6da431bd49dfb41c7ba99192c4ffbd2afa4702cbdcf"
     }
   ]
 }
